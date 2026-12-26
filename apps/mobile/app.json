@@ -2,10 +2,22 @@
   "expo": {
     "name": "حاسبة توزيع المياه",
     "slug": "water-meter-calculator",
-    "version": "1.0.0",
+    "version": "1.1.0",
+    "icon": "./assets/app-icon.png",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "android": { "package": "com.watermeter.calculator" },
+    "splash": {
+      "image": "./assets/app-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f3f7f6"
+    },
+    "android": {
+      "package": "com.watermeter.calculator",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#17332d"
+      }
+    },
     "ios": { "bundleIdentifier": "com.watermeter.calculator", "supportsTablet": true }
   }
 }
